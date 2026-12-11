@@ -1,0 +1,46 @@
+{
+  "model": {
+    "DeepSketcher-7B": {
+      "class": "DeepSketcherChat",
+      "model_path": "Rex1090/DeepSketcher",
+      "revision": "main",
+      "max_new_tokens": 2048,
+      "max_edits": 3,
+      "qformer_heads": 28,
+      "answer_only": true,
+      "return_trace": true
+    },
+    "DeepSketcher-7B-Identity": {
+      "class": "DeepSketcherChat",
+      "model_path": "Rex1090/DeepSketcher",
+      "revision": "main",
+      "max_new_tokens": 2048,
+      "max_edits": 3,
+      "editor_mode": "identity",
+      "answer_only": true,
+      "return_trace": true
+    }
+  },
+  "data": {
+    "MathVerse_MINI_Vision_Only": {
+      "class": "MathVerse",
+      "dataset": "MathVerse_MINI_Vision_Only"
+    },
+    "MathVision_MINI": {
+      "class": "MathVision",
+      "dataset": "MathVision_MINI"
+    },
+    "MathVista_MINI": {
+      "class": "MathVista",
+      "dataset": "MathVista_MINI"
+    },
+    "LogicVista": {
+      "class": "LogicVista",
+      "dataset": "LogicVista"
+    },
+    "WeMath": {
+      "class": "WeMath",
+      "dataset": "WeMath"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deepsketcher"
+version = "0.1.0"
+description = "Inference and evaluation for DeepSketcher"
+readme = "README.md"
+requires-python = ">=3.9"
+dynamic = ["dependencies"]
+
+[project.scripts]
+deepsketcher = "deepsketcher.cli:main"
+deepsketcher-batch = "deepsketcher.batch:main"
+deepsketcher-eval = "deepsketcher.vlmevalkit:main"
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.setuptools.packages.find]
+include = ["deepsketcher*"]
